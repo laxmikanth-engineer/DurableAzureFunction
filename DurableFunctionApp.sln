@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DurableFunctionApp", "DurableFunctionApp.csproj", "{6B092F6A-B479-4372-BCFE-21A3F03B805E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6B092F6A-B479-4372-BCFE-21A3F03B805E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6B092F6A-B479-4372-BCFE-21A3F03B805E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6B092F6A-B479-4372-BCFE-21A3F03B805E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6B092F6A-B479-4372-BCFE-21A3F03B805E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6092FAA6-C10C-472F-BF25-51414C96C098}
+	EndGlobalSection
+EndGlobal
